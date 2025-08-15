@@ -1,0 +1,23 @@
+{
+  "name": "campos-cardiologia",
+  "version": "1.0.0",
+  "description": "Landing page elegante para a Clínica Campos Cardiologia com sistema de agendamento completo",
+  "main": "index.js",
+  "scripts": {
+    "start": "live-server --port=3000 --entry-file=index.html",
+    "build": "echo 'Build completed'",
+    "dev": "live-server --port=3000 --entry-file=index.html --watch"
+  },
+  "keywords": [
+    "cardiologia",
+    "clinica",
+    "agendamento",
+    "telemedicina",
+    "saude"
+  ],
+  "author": "Campos Cardiologia",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
