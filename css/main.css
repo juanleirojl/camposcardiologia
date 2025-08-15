@@ -1,10 +1,10 @@
 /* ===== GLOBAL STYLES ===== */
 :root {
   /* Primary Colors */
-  --primary-color: #2563eb;
-  --primary-dark: #1d4ed8;
-  --primary-light: #3b82f6;
-  --primary-gradient: linear-gradient(135deg, #2563eb 0%, #3b82f6 100%);
+  --primary-color: #dc2626;
+  --primary-dark: #b91c1c;
+  --primary-light: #ef4444;
+  --primary-gradient: linear-gradient(135deg, #dc2626 0%, #ef4444 100%);
   
   /* Secondary Colors */
   --secondary-color: #ec4899;
@@ -517,7 +517,7 @@ input, textarea, select {
   left: 0;
   width: 100%;
   height: 100%;
-  background: linear-gradient(135deg, rgba(37, 99, 235, 0.05) 0%, rgba(59, 130, 246, 0.1) 100%);
+  background: linear-gradient(135deg, rgba(220, 38, 38, 0.05) 0%, rgba(239, 68, 68, 0.1) 100%);
 }
 
 .hero-content {
